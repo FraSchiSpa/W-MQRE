@@ -67,7 +67,7 @@ fit <- mqre_wt(y = y, x = X, w1 = w1, w2 = w2, scaling = "2",
 | `x` | Design matrix; the first column must be the intercept (a column of 1s) |
 | `w1` | Level-1 sampling weights, conditional on the selection of the group (one per unit) |
 | `w2` | Level-2 sampling weights, repeated for every unit of the group (same length as `y`) |
-| `scaling` | Scaling of the level-1 weights within each group: `"1"` multiplies them by sum(w) / sum(w²), `"2"` makes them sum to the group sample size. Must be given explicitly |
+| `scaling` | Scaling of the level-1 weights within each group: `"1"` multiplies them by sum(w) / sum(w²), `"2"` (default) makes them sum to the group sample size |
 | `group` | Group identifier. Use consecutive integers 1, 2, ..., m, with the data sorted by group |
 | `qtl` | Quantile, between 0 and 1 |
 | `tol`, `maxit` | Convergence tolerance (default `1e-06`) and maximum number of iterations (default `100`) |

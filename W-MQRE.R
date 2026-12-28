@@ -1,7 +1,7 @@
 require(MASS)
 require(nlme)
 require(Matrix)
-mqre_wt<-function(y,x,w1,w2,scaling=c("1","2"),group,qtl,tol=1e-06,maxit=100,k=100,k_v=100)
+mqre_wt<-function(y,x,w1,w2,scaling="2",group,qtl,tol=1e-06,maxit=100,k=100,k_v=100)
   
 {
   
