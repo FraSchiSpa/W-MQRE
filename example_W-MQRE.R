@@ -1,4 +1,5 @@
 # This file provide an example of using th Weighted M-quantile random effects regression.
+# contact: francesco.schirripa@ec.unipi.it
 
 rm(list=ls(all=TRUE))
 
