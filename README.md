@@ -4,7 +4,6 @@ R code for the weighted M-quantile random-effects regression model proposed in:
 
 > Schirripa Spagnolo, F., Salvati, N., D'Agostino, A., Nicaise, I. (2020). The use of sampling weights in M-quantile random-effects regression: an application to Programme for International Student Assessment mathematics scores. *Journal of the Royal Statistical Society: Series C (Applied Statistics)*, 69(4), 991–1012. https://doi.org/10.1111/rssc.12418
 
-Preprint: [arXiv:1802.08004](https://arxiv.org/abs/1802.08004)
 
 ## What the code does
 
@@ -31,7 +30,7 @@ For the chosen quantile, the function `mqre_wt()` works in four steps:
 | `README.md` | This guide |
 | `LICENSE` | Terms of use of the code (MIT License) |
 
-The example uses simulated data only. This repository does not contain the PISA data or the scripts for the PISA application.
+The example uses simulated data only.
 
 ## Requirements
 
@@ -81,18 +80,6 @@ A list with:
 - `Variances`: level-1 and level-2 variance components, with standard errors and 95% confidence limits;
 - `quantile`: the fitted quantile;
 - `rand.eff`: predicted random effects, one per group.
-
-### Expected output of the example
-
-Obtained with R 4.3.3, `Matrix` 1.6-5 and `sampling` 2.10:
-
-| | Estimate | Std. error |
-|---|---|---|
-| Constant | 101.14191 | 0.38608 |
-| X1 | 1.98195 | 0.01937 |
-| X2 | 0.83644 | 0.29515 |
-| Level-1 variance | 6.83704 | 1.45969 |
-| Level-2 variance | 4.00108 | 3.33241 |
 
 ## Citation
 
